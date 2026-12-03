@@ -3,3 +3,4 @@
 .flex{display:flex}.flex-col{flex-direction:column}.items-center{align-items:center}.p-12{padding:3rem}.pt-8{padding-top:2rem}@media (min-width:640px){.sm\:px-16{padding-left:4rem;padding-right:4rem}}@media (min-width:768px){.md\:w-auto{width:auto}}@media (min-width:1024px){.lg\:px-64{padding-left:16rem;padding-right:16rem}}@media (min-width:1280px){.xl\:w-screen{width:100vw}}
 .footer-section{background-color:#a0e0e0}.box{background-color:red;height:100px;width:100px}li{font-family:Arial,Helvetica,sans-serif}.footer{color:#000;font-size:1rem}.footer img{padding:1rem;width:200px}
 
+.footer p{text-align:center}.footer p span{display:inline-block}

@@ -3,6 +3,7 @@
 音檔放在 audio/<jan|feb|...>.mp3，存在才會顯示播放器；加入音檔後重新執行即可。
 HTML 結構與 class 名稱沿用原站，搭配 assets/base.css + home.css / month.css（取自原站樣式）保持相同排版比例。
 """
+import hashlib
 import json
 from html import escape
 from pathlib import Path
@@ -11,6 +12,10 @@ ROOT = Path(__file__).parent
 GA_ID = "G-XDE3PHY0TX"
 months = json.loads((ROOT / "data/months.json").read_text(encoding="utf-8"))
 by_id = {m["id"]: m for m in months}
+
+
+def css_ver(name):
+    return hashlib.md5((ROOT / "assets" / f"{name}.css").read_bytes()).hexdigest()[:8]
 
 
 def find_file(folder, stem):
@@ -22,8 +27,8 @@ def footer(prefix):
     return f"""<section class="footer-section">
   <div class="footer flex flex-col items-center p-12 sm:px-16 lg:px-64 pt-8">
     <a href="https://www.rti.org.tw/" target="_blank" rel="noopener"><img src="{prefix}images/rti_logo.png" alt="Rti 中央廣播電臺"></a>
-    <p> 財團法人中央廣播電臺 臺北市104中山區北安路55號 TEL:886-2-28856168 FAX:886-2-28855423 </p>
-    <p> 本網站建議使用Chrome、Firefox、Edge、Safari等電腦或行動裝置瀏覽器，本站不支援舊版IE瀏覽器。 </p>
+    <p><span>財團法人中央廣播電臺</span> <span>臺北市104中山區北安路55號</span> <span>TEL:886-2-28856168</span> <span>FAX:886-2-28855423</span></p>
+    <p><span>本網站建議使用Chrome、Firefox、Edge、Safari等</span><span>電腦或行動裝置瀏覽器，</span><span>本站不支援舊版IE瀏覽器。</span></p>
   </div>
 </section>"""
 
@@ -37,8 +42,8 @@ def page(title, body, prefix, css):
 <title>{escape(title)}</title>
 <meta name="description" content="Rti 央廣 2025 臺灣聲音記憶桌曆 The Sounds of Taiwan">
 <link rel="icon" href="{prefix}Rtin.ico">
-<link rel="stylesheet" href="{prefix}assets/base.css">
-<link rel="stylesheet" href="{prefix}assets/{css}.css">
+<link rel="stylesheet" href="{prefix}assets/base.css?v={css_ver('base')}">
+<link rel="stylesheet" href="{prefix}assets/{css}.css?v={css_ver(css)}">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>
 <script>
