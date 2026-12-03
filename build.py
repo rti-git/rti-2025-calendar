@@ -106,7 +106,7 @@ def build_month(m):
     <div class="head_box"><p>{t}</p><p>{escape(m['title_en'])}</p></div>
     <div class="main">
       <p>{escape(m['copywriting'])}</p>
-      <p>{escape(m['copyen'])}</p>
+      <p lang="en">{escape(m['copyen'])}</p>
     </div>
     <div class="download-buttons">
       <a class="pc" href="{p}{pc_dl}" download="Rti2025calendar_{m['month']}_pc{Path(pc_dl).suffix}">

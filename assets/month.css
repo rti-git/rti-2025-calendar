@@ -3,3 +3,4 @@
 
 /* 靜態版補充 */
 .download-buttons a{align-items:center;display:flex;flex-direction:column;text-align:center}.pagination a{display:inline-block;text-align:center}.pagination .home{line-height:40px;vertical-align:4px}.pagination .play-btn .caret{display:block;height:24px;width:12px}
+.cal-item .main p{text-align:justify}.cal-item .main p[lang=en]{-webkit-hyphens:auto;hyphens:auto}
