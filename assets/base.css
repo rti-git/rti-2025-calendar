@@ -4,3 +4,4 @@
 .footer-section{background-color:#a0e0e0}.box{background-color:red;height:100px;width:100px}li{font-family:Arial,Helvetica,sans-serif}.footer{color:#000;font-size:1rem}.footer img{padding:1rem;width:200px}
 
 .footer p{text-align:center}.footer p span{display:inline-block}
+@media (max-width:639px){.footer p span{display:block}}

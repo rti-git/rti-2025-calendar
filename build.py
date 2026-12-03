@@ -28,7 +28,7 @@ def footer(prefix):
   <div class="footer flex flex-col items-center p-12 sm:px-16 lg:px-64 pt-8">
     <a href="https://www.rti.org.tw/" target="_blank" rel="noopener"><img src="{prefix}images/rti_logo.png" alt="Rti 中央廣播電臺"></a>
     <p><span>財團法人中央廣播電臺</span> <span>臺北市104中山區北安路55號</span> <span>TEL:886-2-28856168</span> <span>FAX:886-2-28855423</span></p>
-    <p><span>本網站建議使用Chrome、Firefox、Edge、Safari等</span><span>電腦或行動裝置瀏覽器，</span><span>本站不支援舊版IE瀏覽器。</span></p>
+    <p><span>本網站建議使用</span><span>Chrome、Firefox、Edge、Safari等</span><span>電腦或行動裝置瀏覽器，</span><span>本站不支援舊版IE瀏覽器。</span></p>
   </div>
 </section>"""
 
