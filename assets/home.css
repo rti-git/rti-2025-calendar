@@ -3,3 +3,5 @@
 
 /* 靜態版補充：首頁紅色標題與月份頁標題同為 24px */
 .head .head_content .content h2{font-size:24px}
+.head .head_content .content p{text-align:justify}
+.head .head_content .content p[lang=en]{-webkit-hyphens:auto;hyphens:auto}
